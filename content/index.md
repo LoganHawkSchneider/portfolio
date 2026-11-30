@@ -4,7 +4,7 @@ permalink: index
 title: Engineering & IT Portfolio
 description: Hands-on documentation covering automotive restoration, 3D printing & micro-electronics, and software engineering projects.
 created: 2026-11-19T05:31:57.263Z
-modified: 2026-11-23T22:00:47.017Z
+modified: 2026-11-30T07:49:02.133Z
 ---
 
 > [!abstract] About This Digital Garden
@@ -15,8 +15,11 @@ modified: 2026-11-23T22:00:47.017Z
 ## Automotive Restoration & Electrical
 
 - **1988 Oldsmobile Ninety-Eight Regency**
-  - [[1988 OldsMobile 98 Repair Log]] — Rear air-leveling suspension diagnostics, strut replacement, and under-dash electrical troubleshooting.
-  - _Upcoming:_ Custom 3D-printed opera light housings with addressable 12V COB LED integration.
+  - [[Struts Repair Log]] — Rear air-leveling suspension diagnostics and strut replacement.
+  - [[AC Repair Log]] — Air Conditioning not functioning, flush system, replacement of components.
+  - [[Electrical Repair Log]] —
+  - [[Fuel and Air Repair Log]] —
+  - _Upcoming:_ Custom 3D-printed opera light housings with 12V COB LED.
 
 ## 3D Printing & Micro-Electronics
 
