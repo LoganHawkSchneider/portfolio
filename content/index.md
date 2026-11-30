@@ -4,7 +4,7 @@ permalink: index
 title: Engineering & IT Portfolio
 description: Hands-on documentation covering automotive restoration, 3D printing & micro-electronics, and software engineering projects.
 created: 2026-11-19T05:31:57.263Z
-modified: 2026-11-30T07:49:02.133Z
+modified: 2026-11-30T07:51:22.358Z
 ---
 
 > [!abstract] About This Digital Garden
@@ -32,9 +32,8 @@ modified: 2026-11-30T07:49:02.133Z
 - **Web Applications & Tools**
   - _Active:_ **EvoTank** — HTML5 Canvas aquarium simulator featuring genetic trait mutations, predator-prey dynamics, and interactive cladogram rendering.
   - _Active:_ **Chromebook Audio/Video Controller** — Browser-based playback speed tool with custom fade-in/fade-out envelopes.
-  - _Architecture:_ Docker-based 3D printing bridge portal for classroom Chromebook-to-printer workflows.
 - **Game Modding (C# / Unity)**
-  - _Completed:_ **Risk of Rain 2 Custom Survivors** — Playable Minecraft Steve and Bard character mods built with BepInEx, R2API, and custom Unity state machines.
+  - _Completed:_ **Risk of Rain 2 Custom Survivors** — Playable Minecraft Steve and Bard character mods built with BepInEx and R2API.
 
 ---
 
