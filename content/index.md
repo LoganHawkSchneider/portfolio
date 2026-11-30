@@ -4,7 +4,7 @@ permalink: index
 title: Engineering & IT Portfolio
 description: Hands-on documentation covering automotive restoration, 3D printing & micro-electronics, and software engineering projects.
 created: 2026-11-19T05:31:57.263Z
-modified: 2026-11-30T07:52:43.475Z
+modified: 2026-11-30T07:54:33.199Z
 ---
 
 > [!abstract] About This Digital Garden
@@ -20,6 +20,8 @@ modified: 2026-11-30T07:52:43.475Z
   - [[Electrical Repair Log]] —
   - [[Fuel and Air Repair Log]] —
   - _Upcoming:_ Custom 3D-printed opera light housings with 12V COB LED.
+  - _Upcoming:_ CV-Axle Replacement
+  - _Upcoming:_ Window Tint Replacement
 
 ## 3D Printing & Micro-Electronics
 

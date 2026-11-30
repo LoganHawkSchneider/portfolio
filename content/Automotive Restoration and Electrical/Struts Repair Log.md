@@ -1,9 +1,9 @@
 ---
 publish: true
 title: Strut Repair
-description: One-sentence summary shown in link previews and Quartz folder listings.
+description: Rear air-leveling suspension diagnostics and strut replacement.
 created: 2026-11-23
-modified: 2026-11-30T07:42:59.536Z
+modified: 2026-11-30T08:18:29.028Z
 tags:
   - project
   - oldsmobile-98
