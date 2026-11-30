@@ -4,7 +4,7 @@ permalink: index
 title: Engineering & IT Portfolio
 description: Hands-on documentation covering automotive restoration, 3D printing & micro-electronics, and software engineering projects.
 created: 2026-11-19T05:31:57.263Z
-modified: 2026-11-30T07:51:22.358Z
+modified: 2026-11-30T07:52:43.475Z
 ---
 
 > [!abstract] About This Digital Garden
@@ -24,7 +24,7 @@ modified: 2026-11-30T07:51:22.358Z
 ## 3D Printing & Micro-Electronics
 
 - **Hardware Prototyping & CAD**
-  - _In Progress:_ Opera light lens scanning and diffuser modeling in FreeCAD for Bambu Lab A1 / A1 Mini production.
+  - _In Progress:_ Opera light lens scanning and diffuser modeling in FreeCAD for Anycubic Kobra 3 Max / Sovol SV06 production.
   - _In Progress:_ ESP32 & Arduino microcontroller sensor and lighting controllers.
 
 ## Software Engineering, IT Systems & Modding
